@@ -1,6 +1,29 @@
 
+30.9.2018
+
 **Security event log**
+
 [[images/eventlog.png]]
 
+* New columns: PID, App, Service, FilterId, Dir, and Action
+    * App: Shows the filename for better readability and displays the full path as a tooltip
+	* Service: Detects the service name based on PID (given the service is still started)
+	* Dir: Direction In/Out
+	* Action: Displays whether the connection was blocked/allowed based on the eventid logged e.g. 5157. In addition, other eventid's are supported as well when such events are produced (depends on the audit policy settings)
+* Improved the performance and also increased the nr of rows to 1500
+* Improved the extraction of app icons by expanding env variables in the path
+* Clicking on a row stops automatic refresh to avoid that scrolling is interrupted
+
 ***Event details and filter name***
+    
+Clicking on a cell in the action column shows additional details from the event log and also tries to identify the blocking filter rule using NetShellHelper
+
 [[images/eventlog-details.png]]
+
+**Options**
+
+[[images/eventlog-details.png]]
+
+* Added console width/height settings (needs restart after change)
+* Some layout improvements and tooltips added
+* Removed (commented out) MinimizeToTry because it's not working
