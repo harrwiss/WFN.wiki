@@ -23,7 +23,7 @@ Clicking on a cell in the action column shows additional details from the event 
 
 **Options**
 
-[[images/eventlog-details.png]]
+[[images/options.png]]
 
 * Added console width/height settings (needs restart after change)
 * Some layout improvements and tooltips added
