@@ -9,6 +9,7 @@
     * App: Shows the filename for better readability and displays the full path as a tooltip
 	* Service: Detects the service name based on PID (given the service is still started)
 	* Dir: Direction In/Out
+    * FilterId: Filter rule id which caused the connection to block
 	* Action: Displays whether the connection was blocked/allowed based on the eventid logged e.g. 5157. In addition, other eventid's are supported as well when such events are produced (depends on the audit policy settings)
 * Improved the performance and also increased the nr of rows to 1500
 * Improved the extraction of app icons by expanding env variables in the path
