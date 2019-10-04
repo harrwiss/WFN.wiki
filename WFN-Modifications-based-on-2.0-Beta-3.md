@@ -1,4 +1,15 @@
 
+04.10.2019
+
+**Security event log**
+
+* Added coloring and font style to the Dir, Action column
+
+[[images/2019-10-04-eventlog.png]]
+
+[[images/2019-10-04-eventlog-details.png]]
+
+
 30.9.2019
 
 **Security event log**
