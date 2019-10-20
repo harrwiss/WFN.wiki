@@ -1,4 +1,19 @@
+20.10.2019
 
+**Map Improvement**
+
+* Added GeoConnection2 to use the Maxmind GeoIP-City database and API instead of the CSV files
+* Changed the Map to use GeoConnection2
+
+**New TestProject**
+
+* Added a TestProject for unit testing the new GeoConnection2
+
+**FirewallHelper**
+
+* Add code for IANA protocol SDRP connections
+
+---
 04.10.2019
 
 **Security event log**
@@ -9,7 +24,7 @@
 
 [[images/2019-10-04-eventlog-details.png]]
 
-
+---
 30.9.2019
 
 **Security event log**
