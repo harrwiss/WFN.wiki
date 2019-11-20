@@ -1,3 +1,42 @@
+
+20.11.2019
+
+**Notifier**
+* Implemented a tray notiy icon for notifier which is shown when minimizing
+* Keep notifier minimized (silent) when the tray icon is shown
+* Anmimated the tray icon when blocking events triggered
+
+**Settings**
+* Cleaned up settings (double-entrys under different nodes)
+* Improved parsing of settings which lead to illegal reference exception for missing nodes
+
+**Connections and Map**
+*	Added DNS host name resolution for ip addresses
+
+**LogHelper**
+* Improved null checks, most importantly on Settings.Default.FirstRun which lead to app crash and other nasty behaviour
+
+---
+09.11.2019
+
+**Security Log**
+* 	Added tcp only filter checkbox and remote host name column
+* 	Added DnsResolver to resolve remote ip's to hostname using dns asynchronous
+* 	Improved filter lookup to include wfp state which includes filters from other filter providers besides windows firewall (e.g third party firewall)
+
+**Options**
+* 	Added Enable DNS host name resolver setting for Security Log
+* 	Added Enable successful connection events setting for Security Log (auditpol /success:enable)
+
+**TestProject**
+*    Added additional tests for NetshHelper and DnsResolver
+*    Cleanup namespace
+
+**Various**
+*    Removed old ip database (IPDatabase.gz)
+*    Cleanup and fix some warnings
+
+---
 20.10.2019
 
 **Map Improvement**
