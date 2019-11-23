@@ -1,12 +1,13 @@
 
 Update 4
 ---
-23.11.2019 (u4)
+23.11.2019
 
 **Notifier**
 * Implemented a tray notiy icon for notifier which is shown when minimizing
 * Keep notifier minimized (silent) when the tray icon is shown
 * Anmimated the tray icon when blocking events triggered
+* Added TargetInfoUrl (https://bgpview.io/ip/{0}) and TargetPortUrl (only in app.config) for customization. The previously used TargetInfoUrl displayed a captcha.
 
 **Settings**
 * Had to change CustomSettingsProvider#SectionName to be consistent with the namespace used in the Settings class. Mainly because the Settings.Designer in VS inserted entries in the wrong section in *app.config*.
@@ -24,9 +25,12 @@ Update 4
 **Connections and Map**
 *	Added DNS host name resolution for ip addresses
 
+**Test Projects**
+* Created new test projects for Console.Tests and Common.Tests
+
 Update 3
 ---
-09.11.2019 (u3)
+09.11.2019
 
 **Security Log**
 * 	Added tcp only filter checkbox and remote host name column
