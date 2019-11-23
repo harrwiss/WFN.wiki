@@ -1,5 +1,7 @@
 
-20.11.2019
+Update 4
+---
+23.11.2019 (u4)
 
 **Notifier**
 * Implemented a tray notiy icon for notifier which is shown when minimizing
@@ -7,24 +9,31 @@
 * Anmimated the tray icon when blocking events triggered
 
 **Settings**
-* Cleaned up settings (double-entrys under different nodes)
-* Improved parsing of settings which lead to illegal reference exception for missing nodes
+* Had to change CustomSettingsProvider#SectionName to be consistent with the namespace used in the Settings class. Mainly because the Settings.Designer in VS inserted entries in the wrong section in *app.config*.
+* Improved parsing in the CustomSettingsProvider on missing or corrupted settings which lead to illegal reference exception. E.g: Loghelper failed to read the FirstRun setting when trying to log an error and then WFN crashed.
+
+***LogHelper***
+* Improved null checks, most importantly on Settings.Default.FirstRun which lead to app crash on startup. To avoid this a default setting is used for missing ones.
+
+***app.config*** 
+* Settings are stored under a different section
+* Old: *Wokhan.WindowsFirewallNotifier.Configuration*
+* New: *Wokhan.WindowsFirewallNotifier.Common.Settings*
+* Consequence: User settings in Options are lost/set to defaults from app.config.
 
 **Connections and Map**
 *	Added DNS host name resolution for ip addresses
 
-**LogHelper**
-* Improved null checks, most importantly on Settings.Default.FirstRun which lead to app crash and other nasty behaviour
-
+Update 3
 ---
-09.11.2019
+09.11.2019 (u3)
 
 **Security Log**
 * 	Added tcp only filter checkbox and remote host name column
 * 	Added DnsResolver to resolve remote ip's to hostname using dns asynchronous
 * 	Improved filter lookup to include wfp state which includes filters from other filter providers besides windows firewall (e.g third party firewall)
 
-**Options**
+**Options/Settings**
 * 	Added Enable DNS host name resolver setting for Security Log
 * 	Added Enable successful connection events setting for Security Log (auditpol /success:enable)
 
@@ -36,6 +45,7 @@
 *    Removed old ip database (IPDatabase.gz)
 *    Cleanup and fix some warnings
 
+Update 2
 ---
 20.10.2019
 
@@ -52,6 +62,7 @@
 
 * Add code for IANA protocol SDRP connections
 
+Update 1
 ---
 04.10.2019
 
