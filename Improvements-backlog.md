@@ -1,11 +1,11 @@
 
-# Possible improvements #
+**TODO (ideas)**
+---
 
-Notifier
+**Notifier**
 
-* Only show icon also when maximized
-* Local port option: false
-* Open Console from tray menu
-* Disable notifier from tray menu (keep tray icon to re-enable?)
-* Always start console minimized and notifier from console instead from eventlog?
-* Use events mechanism instead of task scheduler entry?
+* Rewrite the notifier to use polling instead of being instantiated from the task scheduler on security log events
+* Improve the button layout for Allow, Block, Skip
+* Remove Block Temporary button (not working and probably not needed)
+* Show resolve IP Hostname in tooltip for Target IP
+* ...
