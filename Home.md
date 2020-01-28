@@ -1,7 +1,7 @@
 # Welcome to the WFN Wiki (harrwiss)
 ## Codename: Wally ##
 
-Latest work in progress binary: 
+Latest work in progress release binaries: [Click here](https://github.com/harrwiss/WFN/releases)
 
 The binaries are provided as is - use at your own risk.
 
