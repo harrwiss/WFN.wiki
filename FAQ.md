@@ -1,6 +1,6 @@
 # Welcome to the WFN Wiki FAQ
 
-Update: 02/2020
+Update: 02/2020 (WFN Version "2019.12-u5" in the title bar)
 
 *Note: This FAQ applies mainly to the lasted work in progress beta release: [Version History](https://github.com/harrwiss/WFN/wiki)*
 
@@ -8,11 +8,28 @@ Update: 02/2020
 
 ## Questions & Answers ##
 
+##### Where should I install WFN?
+
+Answer
+* Currently the recommended way is to extract the downloaded ZIP file into a directory but NOT in a *Program Files...* directory. For example, C:\WFN would be a good place.
+* The reason for this limitation are windows security constraints, which are not yet handled properly by WFN and need to be investigated. 
+
+---
+
+##### What Options should I use?
+
+Answer
+* Enable all options except:
+  * Enable Verbose logging ...
+  * Enable successful connection events.
+
+---
+
 ##### Likely an easy fix, we need column sizes/positions, and the program window to remain where you left them when you tab between the pages of the app, and when you've opened and closed the app.
 
 Answer
 * It depends - it is quite some work to retrieve and maintain all the user settings.
-* At least in the security log the column sizes where adjusted to the content which should require much less manual adjustments now.
+* At least in the security log the column sizes were adjusted to the content which should require much less manual adjustments now.
 * Tip: The window size for the console application can now be set in the options.
 
 ---
@@ -29,7 +46,7 @@ Answer
 ###### Now, I don't know if it's "how" I'm allowing them or what, you have so many options in the pop-up with ports etc. 
 Answer
 * Remember: *The more specific a rule is, the more rules you have to create for a program.*
-* Recommendation for advance rule settings:
+* Recommendation for advanced rule settings:
     1. **Profile**: Not selected - it is usually better to create the rule for all profiles in the windows firewall
     2. **Protocol**: Per default the protocol of the connection is chosen - best to leave as is
     3. **Local Port**: The port dynamically allocated by the program making the connection - default: unselected
