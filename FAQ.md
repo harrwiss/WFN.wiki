@@ -25,6 +25,22 @@ Answer
 
 ---
 
+##### Allow, Block, Skip options
+What do the other options *Allow temporarely*, *Block temporarely*, etc. do?
+
+Answer
+* *Block temporarely* Should block a connection temporarely but does not work and will probably be removed - use Skip instead
+* *Allow temporarely* Displays a colored shield icon in the tray area indicating the status - clicking on it makes it disappear again.
+* *Skip program* Instead of skipping a single connection attempt, all connection attempts for a program are skipped which can be quite handy.
+* *Skip all* Skips all prompts and closes the *Notifier* window. 
+
+* **Tip**: The *Notifier* window can be minimized to the tray area which also hides the window. The difference to *Skip all* is however,
+ that it stays active in the background still recording all connection attempts.
+ This makes it possible to decide on the action at a later time when re-opening the window.
+
+
+---
+
 ##### Likely an easy fix, we need column sizes/positions, and the program window to remain where you left them when you tab between the pages of the app, and when you've opened and closed the app.
 
 Answer
